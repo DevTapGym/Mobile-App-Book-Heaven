@@ -260,7 +260,7 @@ class _DetailScreenState extends State<DetailScreen>
       leading: IconButton(
         icon: Container(
           decoration: BoxDecoration(
-            color: Colors.white.withOpacity(0.9),
+            color: Colors.white.withValues(alpha: 0.9),
             shape: BoxShape.circle,
           ),
           padding: const EdgeInsets.all(8),
@@ -276,7 +276,7 @@ class _DetailScreenState extends State<DetailScreen>
         IconButton(
           icon: Container(
             decoration: BoxDecoration(
-              color: Colors.white.withOpacity(0.9),
+              color: Colors.white.withValues(alpha: 0.9),
               shape: BoxShape.circle,
             ),
             padding: const EdgeInsets.all(8),
@@ -289,7 +289,7 @@ class _DetailScreenState extends State<DetailScreen>
         IconButton(
           icon: Container(
             decoration: BoxDecoration(
-              color: Colors.white.withOpacity(0.9),
+              color: Colors.white.withValues(alpha: 0.9),
               shape: BoxShape.circle,
             ),
             padding: const EdgeInsets.all(8),
@@ -312,7 +312,10 @@ class _DetailScreenState extends State<DetailScreen>
             gradient: LinearGradient(
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
-              colors: [AppColors.primary, AppColors.primary.withOpacity(0.8)],
+              colors: [
+                AppColors.primary,
+                AppColors.primary.withValues(alpha: 0.8),
+              ],
             ),
           ),
           child: Stack(
@@ -325,7 +328,7 @@ class _DetailScreenState extends State<DetailScreen>
                   width: 200,
                   height: 200,
                   decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(0.1),
+                    color: Colors.white.withValues(alpha: 0.1),
                     shape: BoxShape.circle,
                   ),
                 ),
@@ -337,7 +340,7 @@ class _DetailScreenState extends State<DetailScreen>
                   width: 150,
                   height: 150,
                   decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(0.1),
+                    color: Colors.white.withValues(alpha: 0.1),
                     shape: BoxShape.circle,
                   ),
                 ),
@@ -427,7 +430,7 @@ class _DetailScreenState extends State<DetailScreen>
                               color:
                                   _currentImageIndex == index
                                       ? Colors.white
-                                      : Colors.white.withOpacity(0.5),
+                                      : Colors.white.withValues(alpha: 0.5),
                               borderRadius: BorderRadius.circular(4),
                             ),
                           ),
@@ -799,7 +802,7 @@ class _DetailScreenState extends State<DetailScreen>
         color: Colors.white,
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.1),
+            color: Colors.black.withValues(alpha: 0.1),
             blurRadius: 10,
             offset: const Offset(0, -2),
           ),
@@ -826,7 +829,7 @@ class _DetailScreenState extends State<DetailScreen>
                     fontSize: 16,
                     shadows: [
                       Shadow(
-                        color: Colors.black.withOpacity(0.2),
+                        color: Colors.black.withValues(alpha: 0.2),
                         offset: const Offset(0, 2),
                         blurRadius: 4,
                       ),
@@ -865,7 +868,7 @@ class _DetailScreenState extends State<DetailScreen>
                     fontSize: 16,
                     shadows: [
                       Shadow(
-                        color: Colors.black.withOpacity(0.2),
+                        color: Colors.black.withValues(alpha: 0.2),
                         offset: const Offset(0, 2),
                         blurRadius: 4,
                       ),
@@ -1009,7 +1012,7 @@ class _DetailScreenState extends State<DetailScreen>
   ) {
     return GestureDetector(
       onTap: onTap,
-      child: Container(
+      child: SizedBox(
         width: 70, // Fixed width for consistent spacing
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -1018,9 +1021,12 @@ class _DetailScreenState extends State<DetailScreen>
               width: 56,
               height: 56,
               decoration: BoxDecoration(
-                color: color.withOpacity(0.1),
+                color: color.withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(16),
-                border: Border.all(color: color.withOpacity(0.3), width: 1),
+                border: Border.all(
+                  color: color.withValues(alpha: 0.3),
+                  width: 1,
+                ),
               ),
               child: Icon(icon, color: color, size: 28),
             ),

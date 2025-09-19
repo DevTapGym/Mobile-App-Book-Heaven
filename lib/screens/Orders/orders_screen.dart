@@ -217,7 +217,9 @@ class _OrdersScreenState extends State<OrdersScreen>
                               ),
                               backgroundColor:
                                   tempStartDate != null
-                                      ? AppColors.primary.withOpacity(0.05)
+                                      ? AppColors.primary.withValues(
+                                        alpha: 0.05,
+                                      )
                                       : null,
                               padding: const EdgeInsets.symmetric(
                                 vertical: 12,
@@ -308,7 +310,9 @@ class _OrdersScreenState extends State<OrdersScreen>
                               ),
                               backgroundColor:
                                   tempEndDate != null
-                                      ? AppColors.primary.withOpacity(0.05)
+                                      ? AppColors.primary.withValues(
+                                        alpha: 0.05,
+                                      )
                                       : null,
                               padding: const EdgeInsets.symmetric(
                                 vertical: 12,
@@ -331,10 +335,10 @@ class _OrdersScreenState extends State<OrdersScreen>
                         width: double.infinity,
                         padding: const EdgeInsets.all(16),
                         decoration: BoxDecoration(
-                          color: AppColors.primary.withOpacity(0.1),
+                          color: AppColors.primary.withValues(alpha: 0.1),
                           borderRadius: BorderRadius.circular(12),
                           border: Border.all(
-                            color: AppColors.primary.withOpacity(0.3),
+                            color: AppColors.primary.withValues(alpha: 0.3),
                           ),
                         ),
                         child: Column(
@@ -486,7 +490,7 @@ class _OrdersScreenState extends State<OrdersScreen>
     return Container(
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       child: Chip(
-        backgroundColor: AppColors.primary.withOpacity(0.1),
+        backgroundColor: AppColors.primary.withValues(alpha: 0.1),
         label: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -504,7 +508,10 @@ class _OrdersScreenState extends State<OrdersScreen>
         ),
         deleteIcon: Icon(Icons.close, size: 16, color: AppColors.primary),
         onDeleted: _clearDateFilter,
-        side: BorderSide(color: AppColors.primary.withOpacity(0.3), width: 1),
+        side: BorderSide(
+          color: AppColors.primary.withValues(alpha: 0.3),
+          width: 1,
+        ),
       ),
     );
   }
@@ -537,7 +544,7 @@ class _OrdersScreenState extends State<OrdersScreen>
             onPressed: _showDateRangeFilter,
             icon: Container(
               decoration: BoxDecoration(
-                color: Colors.white.withOpacity(0.2),
+                color: Colors.white.withValues(alpha: 0.2),
                 borderRadius: BorderRadius.circular(8),
               ),
               padding: const EdgeInsets.all(8),

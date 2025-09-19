@@ -33,7 +33,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Book Heaven App',
-      home: const MainScreen(),
+      home: const OnboardingWrapper(),
       debugShowCheckedModeBanner: false,
       routes: {
         '/main': (context) => const MainScreen(),
