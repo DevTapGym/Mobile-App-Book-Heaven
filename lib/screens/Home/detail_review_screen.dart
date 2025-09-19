@@ -214,7 +214,7 @@ class _DetailReviewScreenState extends State<DetailReviewScreen> {
                 color: Colors.white,
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.1),
+                    color: Colors.black.withValues(alpha: 0.1),
                     blurRadius: 8,
                     offset: const Offset(0, 2),
                   ),
@@ -238,7 +238,7 @@ class _DetailReviewScreenState extends State<DetailReviewScreen> {
                       backgroundColor: Colors.white,
                       selected: filterHasImages,
                       onSelected: (v) => setState(() => filterHasImages = v),
-                      selectedColor: AppColors.primary.withOpacity(0.4),
+                      selectedColor: AppColors.primary.withValues(alpha: 0.4),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(6),
                       ),
@@ -414,7 +414,7 @@ Widget _buildBottomBar() {
       color: Colors.white,
       boxShadow: [
         BoxShadow(
-          color: Colors.black.withOpacity(0.1),
+          color: Colors.black.withValues(alpha: 0.1),
           blurRadius: 10,
           offset: const Offset(0, -2),
         ),
@@ -441,7 +441,7 @@ Widget _buildBottomBar() {
                   fontSize: 16,
                   shadows: [
                     Shadow(
-                      color: Colors.black.withOpacity(0.2),
+                      color: Colors.black.withValues(alpha: 0.2),
                       offset: const Offset(0, 2),
                       blurRadius: 4,
                     ),
@@ -480,7 +480,7 @@ Widget _buildBottomBar() {
                   fontSize: 16,
                   shadows: [
                     Shadow(
-                      color: Colors.black.withOpacity(0.2),
+                      color: Colors.black.withValues(alpha: 0.2),
                       offset: const Offset(0, 2),
                       blurRadius: 4,
                     ),
